@@ -1,0 +1,39 @@
+# Virtual environment
+
+.venv/
+venv/
+env/
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset and processed data
+
+data/raw/
+data/processed/
+
+# Trained models and scalers
+
+models/*.pkl
+models/*.joblib
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# Environment variables
+
+.env
+
+# Logs
+
+*.log

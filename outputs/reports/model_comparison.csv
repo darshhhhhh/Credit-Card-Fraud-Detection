@@ -1,0 +1,5 @@
+model,threshold,accuracy,precision,recall,f1_score,roc_auc,pr_auc
+Logistic Regression Baseline,0.5,0.9992,0.8289,0.6429,0.7241,0.9572,0.7388
+Logistic Regression Class Weight,0.5,0.9755,0.0609,0.9184,0.1142,0.972,0.7175
+Random Forest Default,0.5,0.9995,0.96,0.7347,0.8324,0.9529,0.8597
+Random Forest Tuned,0.3,,0.9318,0.8367,0.8817,0.9529,0.8597

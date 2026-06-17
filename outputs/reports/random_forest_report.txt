@@ -1,0 +1,18 @@
+Random Forest Results
+---------------------
+Accuracy  : 0.9995
+Precision : 0.9600
+Recall    : 0.7347
+F1-score  : 0.8324
+ROC-AUC   : 0.9529
+PR-AUC    : 0.8597
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.96      0.73      0.83        98
+
+    accuracy                           1.00     56962
+   macro avg       0.98      0.87      0.92     56962
+weighted avg       1.00      1.00      1.00     56962

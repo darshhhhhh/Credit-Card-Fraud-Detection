@@ -1,0 +1,10 @@
+Best Threshold Report
+---------------------
+Best threshold by F1-score: 0.99
+Precision: 0.5685
+Recall: 0.8469
+F1-score: 0.6803
+True Negatives: 56801
+False Positives: 63
+False Negatives: 15
+True Positives: 83
